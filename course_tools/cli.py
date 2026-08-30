@@ -48,7 +48,7 @@ def run(args: Args):
     course_rules = {}
     rules_file_contents = pathlib.Path(args.course_rules).read_text()
 
-    exec(compile(rules_file_contents, args.course_rules, "exec"), course_rules)  # ruff:ignore[exec-builtin]
+    exec(compile(rules_file_contents, args.course_rules, "exec"), course_rules)
 
     database = Database(course_rules)
 
