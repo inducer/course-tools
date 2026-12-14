@@ -49,7 +49,7 @@ extend-ignore = [
     "missing-whitespace-around-arithmetic-operator",
     "module-import-not-at-top-of-file",
     "printf-string-formatting",
-    "f-string",
+    "str-format",
 
     # FIXME: This is a longer discussion...
     "non-empty-init-module", # __init__ should only contain reexports
