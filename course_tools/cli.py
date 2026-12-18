@@ -46,7 +46,7 @@ def run(args: Args):
         raise RuntimeError("course rules module needed")
 
     course_rules = {}
-    rules_file_contents = pathlib.Path(args.course_rules).read_text()
+    rules_file_contents = pathlib.Path(args.course_rules).read_bytes()
 
     exec(compile(rules_file_contents, args.course_rules, "exec"), course_rules)
 
